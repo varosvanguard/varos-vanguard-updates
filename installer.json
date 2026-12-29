@@ -1,7 +1,7 @@
 {
-  "clientVersion": "1.1.1",
-  "clientSha256": "7fbde045d6a5694804e26325a99b2e0950b093114255737f2acbb202a5e32867",
-  "clientSize": 772545356,
+  "clientVersion": "1.1.2",
+  "clientSha256": "d2084169f4216ee915d1fe5bcde09f4be0192d85419a3a4c0a8b8f09508c8fff",
+  "clientSize": 772551167,
   "minInstallerVersion": "1.2.0",
   "latestInstallerVersion": "1.2.0",
   "installerUrl": "https://discord.gg/RqG89qmnjt"
